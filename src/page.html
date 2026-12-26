@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FIRE研究会 記事マップ</title>
+<meta name="claude:search" content="noteのFIRE研究会が公開した94記事を、テーマ、サブテーマ、読者層のサンキー図とカテゴリマップで整理したページ。図のテーマや読者層を選ぶと下の記事一覧が絞り込まれ、タイトルから元記事を開ける。白地に色分けした帯が流れる見た目。記事索引、コンテンツマップ。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#191919);--ink:light-dark(#191919,#efefef);--sub:light-dark(#5c5c5c,#ababab);--line:light-dark(#dcdcdc,#3a3a3a);--fill:light-dark(#f4f4f2,#242424);
+--H:light-dark(#257de0,#338ced);--I:light-dark(#f47230,#e76624);--M:light-dark(#00b894,#00a888);--G:light-dark(#f2a600,#d28e05);--R:light-dark(#ee7fac,#e24d8b);--L:light-dark(#008a17,#0aac23);--S:light-dark(#6a4ce2,#9887ef);--E:light-dark(#ec4647,#eb6263);--N:light-dark(#8a8a8a,#8f8f8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+main,header,footer{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1,h2,h3,p{margin:0}h1,h2{line-height:1.2;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+a{color:inherit}:focus-visible{outline:3px solid var(--H);outline-offset:2px}
+.scroll{overflow-x:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding-top:clamp(24px,4vw,48px)}h1{font-size:clamp(30px,4.6vw,48px)}
+header p{color:var(--sub);max-width:46em;margin-top:12px}
+#facts{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:18px;padding:0;list-style:none}#facts b{font-size:26px;margin-right:4px}#facts li{color:var(--sub)}#facts b{color:var(--ink)}
+.heads{display:flex;justify-content:space-between;color:var(--sub);font-size:14px;margin-top:28px}
+#wrap svg{display:block;width:100%;min-width:700px}.heads{min-width:700px}
+svg text{fill:var(--ink);font-size:14px;font-family:inherit}svg .c{fill:var(--sub);font-size:13px}
+svg path{transition:opacity .2s}svg g[role=button]{cursor:pointer}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+.tip{position:fixed;z-index:5;background:var(--ink);color:var(--bg);padding:6px 10px;border-radius:4px;font-size:14px;pointer-events:none;max-width:280px}
+.note{font-size:14px;color:var(--sub);margin-top:10px}
+</style>
+<header><h1>94記事の半分は、家計・投資・金利の話</h1>
+<p>noteの<a href="https://note.com/shin_fire_labo">FIRE研究会</a>（CFPによるお金と暮らしの発信）の全記事を、テーマと読者層で整理しました。2026年12月26日時点。</p>
+<ul id="facts"><li><b>__RECENT__件</b>が2026年6月以降の公開</li><li><b>__MEM__件</b>が会員限定（うち動画3件）</li><li><b>__MID__件</b>が40〜60代・定年前後に向けた話</li></ul></header>
+<main>
+<section aria-label="サンキー図"><div class="scroll" id="wrap"><div class="heads"><span>テーマ</span><span>サブテーマ</span><span>主な読者層</span></div><svg id="sk" role="group" aria-label="テーマからサブテーマ、読者層への記事数の流れ"></svg></div>
+<p class="note">帯の太さは記事数です。項目を押すと、その記事だけを下のカテゴリマップに表示します。</p></section>
+<style>
+#map{padding-top:clamp(36px,5vw,64px)}#map>h2{font-size:clamp(26px,3.4vw,36px)}
+#bar{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 8px;align-items:center}
+#bar button,#bar input{font:inherit;min-height:44px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);padding:0 14px}#bar button{cursor:pointer}#bar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#bar input{flex:1 1 200px}
+#st{color:var(--sub);min-height:1.6em}
+.th{display:grid;grid-template-columns:210px minmax(0,1fr);gap:20px 32px;border-top:2px solid var(--ink);padding:20px 0 34px}
+.th h3{font-size:22px;line-height:1.3;display:flex;gap:10px;align-items:baseline}.th h3 i{flex:none;width:14px;height:14px;background:var(--k)}
+.big{font-size:44px;line-height:1.1;font-weight:700;margin-top:6px}.big small{font-size:16px;font-weight:400}
+.meta{color:var(--sub);font-size:14px}
+.subs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.sb{background:var(--fill);padding:14px 16px}.sb h4{margin:0 0 6px;font-size:16px;display:flex;justify-content:space-between;gap:8px}.sb h4 span{color:var(--sub);font-weight:400}
+.sb ul{list-style:none;margin:0;padding:0}.sb li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.5}
+.sb a{text-decoration:none;display:block}.sb a:hover{text-decoration:underline}.sb li div{color:var(--sub);font-size:13px;margin-top:2px}.tag{color:var(--ink);border:1px solid var(--sub);border-radius:3px;padding:0 5px;margin-left:6px}
+footer{padding-block:20px 48px;color:var(--sub);font-size:14px}footer p{max-width:60em}
+@media(max-width:760px){.th{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="map"><h2>カテゴリマップ</h2>
+<div id="bar"><button data-a="" aria-pressed="true">すべて</button><button data-a="free" aria-pressed="false">無料</button><button data-a="mem" aria-pressed="false">会員限定</button><input id="q" type="search" placeholder="タイトルを検索" aria-label="タイトルを検索"><button id="clr" hidden>絞り込みを解除</button></div>
+<p id="st" role="status"></p><div id="list"></div></section></main>
+<footer><p>テーマ・サブテーマ・読者層は、記事タイトルをもとにClaudeが1記事1分類で割り当てたもので、note側の公式な分類ではありません。年代や立場がタイトルから読み取れない記事は「幅広い読者」としました。平均スキは、取得時点で表示のなかった記事を0として計算しています。</p></footer>
+<div class="tip" hidden></div>
+<script>{
+const A=__DATA__;
+const T=[['H','家計管理・節約'],['I','資産運用・NISA'],['M','金利・経済ニュース'],['G','備え・保険・親のこと'],['R','老後・退職金・年金'],['L','働き方・生き方'],['S','税金・給与・制度'],['E','子ども・教育費'],['N','お知らせ']];
+const U={H1:'季節の出費・買い方',H2:'物価高・固定費',H3:'予算づくり・決算',H4:'ボーナスの使い道',I1:'NISA・iDeCo',I2:'資産配分・リバランス',I3:'株・投信・債券',M1:'日銀・金利上昇',M2:'住宅ローン',M3:'相場・海外情勢',G1:'保険・公的保障',G2:'実家・介護・相続',G3:'災害・詐欺・情報漏えい',R1:'年金と生活費',R2:'退職金の守り方',R3:'定年後の働き方',L1:'移住・2拠点生活',L2:'学び直し・人生設計',L3:'価値観・お金の基礎',S1:'税の控除・給付',S2:'給与明細・手取り',E1:'教育費の準備',E2:'こどもNISA',N1:'活動・会員向け案内'};
+const P={mid:'40〜60代・定年前後',oya:'親を支える世代',work:'会社員・パート',kid:'子育て世帯',all:'幅広い読者'};
+const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let sel=null,acc='',q='';
+const hit=(a,k)=>!k||(k[0]=='t'?a.s[0]==k[1]:k[0]=='s'?a.s==k[1]:k[0]=='p'?a.p==k[1]:a.s==k[1]&&a.p==k[2]);
+const nm=k=>k[0]=='t'?T.find(t=>t[0]==k[1])[1]:k[0]=='s'?U[k[1]]:k[0]=='p'?P[k[1]]:U[k[1]]+' → '+P[k[2]];
+const svg=$('#sk'),keys={};
+function draw(){
+ const W=Math.max(700,svg.clientWidth),u=5,Ht=94*u+23*13+8,nw=12,x=[0,W*.42,W-nw];
+ const col=(ids,f,X)=>{const tot=A.length*u,g=ids.length>1?(Ht-8-tot)/(ids.length-1):0;let y=4;const o={};for(const i of ids){const n=A.filter(a=>f(a)==i).length;o[i]={x:X,y,n,h:n*u,i:y,o:y};y+=n*u+g}return o};
+ const a=col(T.map(t=>t[0]),r=>r.s[0],x[0]),b=col(Object.keys(U),r=>r.s,x[1]),c=col(Object.keys(P),r=>r.p,x[2]);
+ let h='';
+ const rib=(m,n,cnt,k,color)=>{const w=cnt*u,x0=m.x+nw,x1=n.x,c=(x0+x1)/2,y0=m.o,y1=n.i;m.o+=w;n.i+=w;const id='k'+k.join('_');keys[id]=k;
+  h+=`<path data-k="${id}" d="M${x0} ${y0}C${c} ${y0} ${c} ${y1} ${x1} ${y1}V${y1+w}C${c} ${y1+w} ${c} ${y0+w} ${x0} ${y0+w}Z" fill="var(--${color})" opacity=".38"/>`};
+ for(const s in U)rib(a[s[0]],b[s],b[s].n,['s',s],s[0]);
+ for(const s in U)for(const p in P){const n=A.filter(r=>r.s==s&&r.p==p).length;if(n)rib(b[s],c[p],n,['l',s,p],s[0])}
+ const node=(o,k,l,color,end)=>{const id='k'+k.join('_');keys[id]=k;const my=o.y+o.h/2+5;
+  h+=`<g role="button" tabindex="0" data-k="${id}" aria-label="${l} ${o.n}件"><rect x="${end?o.x-150:o.x}" y="${o.y-5}" width="170" height="${o.h+10}" fill="transparent"/><rect x="${o.x}" y="${o.y}" width="${nw}" height="${o.h}" fill="${color}"/><text x="${end?o.x-8:o.x+nw+8}" y="${my}" ${end?'text-anchor="end"':''}>${l} <tspan class="c">${o.n}</tspan></text></g>`};
+ T.forEach(t=>node(a[t[0]],['t',t[0]],t[1],`var(--${t[0]})`));
+ for(const s in U)node(b[s],['s',s],U[s],`var(--${s[0]})`);
+ for(const p in P)node(c[p],['p',p],P[p],'var(--ink)',1);
+ svg.setAttribute('viewBox',`0 0 ${W} ${Ht}`);svg.style.height=Ht+'px';svg.innerHTML=h;paint();
+}
+function paint(k=sel){svg.querySelectorAll('path').forEach(p=>{const m=keys[p.dataset.k];
+ const on=!k||A.some(a=>hit(a,k)&&hit(a,m));p.setAttribute('opacity',!k?.38:on?.68:.08)})}
+function list(){
+ const R=A.filter(a=>hit(a,sel)&&(!acc||(acc=='mem'?/[mv]/.test(a.a):!a.a))&&a.t.toLowerCase().includes(q));
+ $('#st').textContent=(sel?nm(sel)+'：':'')+R.length+'件を表示';$('#clr').hidden=!(sel||acc||q);
+ $('#list').innerHTML=T.map(([k,n])=>{const r=R.filter(a=>a.s[0]==k);if(!r.length)return'';
+  const av=(r.reduce((s,a)=>s+a.l,0)/r.length).toFixed(1),m=r.filter(a=>/[mv]/.test(a.a)).length;
+  return `<section class="th" style="--k:var(--${k})"><div><h3><i></i>${n}</h3><p class="big">${r.length}<small> 件</small></p><p class="meta">平均スキ ${av}${m?`<br>会員限定 ${m}件`:''}</p></div><div class="subs">`+
+  Object.keys(U).filter(s=>r.some(a=>a.s==s)).map(s=>{const z=r.filter(a=>a.s==s);return `<div class="sb"><h4>${U[s]}<span>${z.length}</span></h4><ul>`+z.map(a=>`<li><a href="https://note.com/shin_fire_labo/n/n${a.i}" target="_blank" rel="noopener">${esc(a.t)}</a><div>${a.d}　スキ ${a.l}${a.a?`<span class="tag">${{m:'会員限定',v:'会員動画',p:'300円'}[a.a]}</span>`:''}</div></li>`).join('')+'</ul></div>'}).join('')+'</div></section>'}).join('')||'<p>該当する記事はありません。</p>'}
+const pick=e=>{const g=e.target.closest('[data-k]');if(!g)return;const k=keys[g.dataset.k];sel=sel&&sel.join()==k.join()?null:k;paint();list()};
+svg.addEventListener('click',pick);svg.addEventListener('keydown',e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();pick(e)}});
+const tip=$('.tip');svg.addEventListener('pointermove',e=>{const g=e.target.closest('[data-k]');if(!g||e.pointerType=='touch'){tip.hidden=true;paint();return}const k=keys[g.dataset.k];tip.textContent=nm(k)+' '+A.filter(a=>hit(a,k)).length+'件';tip.hidden=false;tip.style.left=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=e.clientY+16+'px';paint(k)});
+svg.addEventListener('pointerleave',()=>{tip.hidden=true;paint()});
+const press=()=>document.querySelectorAll('[data-a]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.a==acc));
+$('#bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.id=='clr'){sel=null;acc='';q='';$('#q').value=''}else acc=b.dataset.a;press();paint();list()});
+$('#q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();list()});
+let lw=0;const ro=new ResizeObserver(()=>{if(svg.clientWidth!=lw){lw=svg.clientWidth;draw()}});ro.observe(svg);draw();list();
+}</script></body></html>
